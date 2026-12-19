@@ -142,7 +142,7 @@ sitemap: false
       <p>Horario de atención:</p>
       <p><strong>Lunes a Viernes: 9:00 AM - 6:00 PM</strong></p>
       {% capture enlace_texto %}
-        Llamar ahora: +57 {{ site.telefono }}
+        Llamar ahora: {{ site.telefono_visible }}
       {% endcapture %}{% include enlace-contacto.html tipo="tel" class="btn btn-secondary" texto=enlace_texto %}
     </div>
 

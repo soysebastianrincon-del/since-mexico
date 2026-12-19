@@ -42,7 +42,7 @@ description: "Lo sentimos, la página que buscas no existe. Explora nuestros ser
       <div class="contact-overlay">
         <img src="{{ 'img/phone-icon.svg' | relative_url }}" width="128" height="128" alt="Teléfono de Since México" title="Teléfono de Since México"
           class="contact-circle">
-        {% capture enlace_texto %}+57 {{ site.telefono }}{% endcapture %}{% include enlace-contacto.html tipo="tel" class="contact-link" texto=enlace_texto %}
+        {% capture enlace_texto %}{{ site.telefono_visible }}{% endcapture %}{% include enlace-contacto.html tipo="tel" class="contact-link" texto=enlace_texto %}
       </div>
       <div class="contact-overlay">
         <img src="{{ 'img/whatsapp-icon.svg' | relative_url }}" width="128" height="128" alt="WhatsApp de Since México" title="WhatsApp de Since México"
