@@ -19,7 +19,9 @@ Sitio de Since para México. Nació el 2026-12-18 como copia de `since-web` (Col
 - GTM `GTM-M4VNX5ZP` (cuenta «Since» de Tag Manager), solo carga en el dominio real.
 - GA4 `G-7XN6EH6NFP` (propiedad «Since México - agenciasincemarketing.mx», cuenta Since).
 - Clarity `zv8wxwp3zt`.
-- Search Console: propiedad de dominio `agenciasincemarketing.mx` verificada por TXT en Hostinger.
+- Search Console: propiedad de dominio `agenciasincemarketing.mx` (cuenta soysebastianrincon@gmail.com), registro TXT agregado en Hostinger el 2026-12-18; la verificación espera a que el DNS se propague.
+- Pixel de Meta: pendiente (falta elegir el portafolio de Meta Business).
+- Repo: soysebastianrincon-del/since-mexico (privado). GitHub Pages y DNS del dominio: pendientes del sí de Sebastián.
 
 ## Reglas de contenido
 
