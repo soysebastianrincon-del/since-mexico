@@ -208,10 +208,17 @@
       },
       "areaServed": {
         "@type": "City",
-        "name": "{{ page.ciudad }}",
-        "containedInPlace": { "@type": "Country", "name": "{{ city_country }}" },
-            "longitude": {{ city_lng }}
-        }
+        "name": {{ page.ciudad | jsonify }},
+        "containedInPlace": {
+          "@type": "State",
+          "name": {{ city_region | jsonify }},
+          "containedInPlace": { "@type": "Country", "name": "{{ city_country }}" }
+        }{% if city_lat and city_lng %},
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": {{ city_lat }},
+          "longitude": {{ city_lng }}
+        }{% endif %}
       },
       "url": "{{ page.url | absolute_url }}"
     }{% elsif page.sector %},
