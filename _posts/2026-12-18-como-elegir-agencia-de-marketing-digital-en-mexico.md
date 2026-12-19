@@ -8,7 +8,7 @@ author: "Sebastián Rincón"
 date: 2026-12-18 09:00:00 -0600
 last_modified_at: 2026-12-18
 hero: /img/marketing-digital-con-since.avif
-jpg: /img/marketing-digital-con-since-1440.avif
+jpg: /img/marketing-digital-con-since-1200.jpg
 alt: "Reunión para elegir una agencia de marketing digital"
 tags: [agencia, contratacion, mexico]
 reading_time: 6
