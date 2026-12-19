@@ -10,7 +10,9 @@ Sitio de Since para México. Nació el 2026-12-18 como copia de `since-web` (Col
 ## Datos del negocio en este sitio
 
 - WhatsApp: +52 1 999 904 9023 (`whatsapp_numero` y `telefono_visible` en `_config.yml`).
-- Precio confirmado: manejo de redes sociales desde $9,500 MXN + IVA al mes (de `since-tema/_data/paises.yml`). Ningún otro precio en MXN está confirmado: los demás servicios dicen «se cotiza».
+- Precios confirmados (documento «Webs since.pdf», 2026-12-18), en MXN + IVA al mes: redes Urano 9,500, Saturno 12,900, Júpiter 19,900; anuncios Arranque 5,900, Crecimiento 7,000, Expansión 12,900. SEO, web, branding y agente de IA: «se cotiza».
+- Equipo: Estefanía Guerrero, cofundadora, solo aparece en México. Since no responde comentarios ni mensajes de las redes de sus clientes.
+- Vocabulario de México: «calendario de contenidos» (no parrilla), «inversión en anuncios» (no pauta), «hospitales, clínicas y consultorios» (no IPS ni EPS). Presencia: solo Colombia, Ecuador y México.
 - Sin dirección física publicada. Mercado: solo México.
 - Cliente de referencia en México: Servicios Dentales Personalizados (Nezahualcóyotl), https://serviciosdentalespersonalizados.mx/.
 

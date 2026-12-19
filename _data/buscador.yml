@@ -42,7 +42,7 @@ es:
   promos:
     - match: [ads, google ads, meta ads, facebook ads, instagram ads, linkedin ads, anuncios, publicidad, campana, campanas, embudo, embudos, ppc, sem]
       titulo: "Agencia de Google Ads y Meta Ads en México"
-      texto: "Campañas con embudo de venta hasta WhatsApp, medidas en cotizaciones y ventas."
+      texto: "Gestión desde $5,900 MXN + IVA al mes, con embudo de venta hasta WhatsApp."
       url: /servicios/campanas-ads-y-embudos-de-venta/
     - match: [redes, redes sociales, community, community manager, instagram, facebook, tiktok, contenido]
       titulo: "Manejo de redes sociales para empresas en México"
@@ -71,7 +71,7 @@ es:
       conversion: true
     - match: [precio, precios, costo, costos, cuesta, cuestan, cuanto, cobra, cobran, tarifa, tarifas, presupuesto, paquetes, planes]
       titulo: "Servicios de marketing digital y precios"
-      texto: "Manejo de redes desde $9,500 MXN + IVA al mes; los demás servicios se cotizan con propuesta por escrito."
+      texto: "Redes desde $9,500 y anuncios desde $5,900 MXN + IVA al mes; lo demás se cotiza."
       url: /servicios/
   wa: "Hola, busqué «{q}» en agenciasincemarketing.mx y quiero información sobre sus servicios de marketing digital"
   t:

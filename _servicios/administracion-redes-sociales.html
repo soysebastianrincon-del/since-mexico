@@ -4,6 +4,7 @@ tema: componentes
 css:
 - portada
 - secciones
+- precios
 title: Manejo de redes sociales para empresas en México | Since
 description: 'Manejo de redes sociales para empresas en México: estrategia, diseño, copies y campañas en Meta para Instagram, Facebook y TikTok. Desde $9,500 MXN + IVA al mes.'
 h1: Manejo de redes sociales para empresas que convierte seguidores en clientes
@@ -47,7 +48,7 @@ cifras:
   texto: solo equipo para estrategia, diseño, anuncios y medición.
 faq:
 - pregunta: ¿Cuánto cuesta el manejo de redes sociales en México con Since?
-  respuesta: Los planes empiezan en $9,500 MXN + IVA al mes. El precio cambia según cuántas redes llevamos, cuántas piezas hacemos al mes y cuántas campañas manejamos. Lo que inviertas en anuncios de Meta se paga aparte, directo a la plataforma.
+  respuesta: Urano cuesta $9,500 MXN + IVA al mes, Saturno $12,900 y Júpiter $19,900, todos más IVA. Cambian en redes, diseños al mes y campañas. Lo que inviertas en anuncios de Meta se paga aparte, directo a la plataforma.
 - pregunta: ¿Cuánto cobra un community manager en México?
   respuesta: Depende de su experiencia y de si solo publica o también diseña y maneja anuncios. Al comparar, pide la lista de tareas de cada mes. Con Since contratas un equipo de estrategia, diseño, textos y anuncios, y el trabajo no se detiene si alguien sale de vacaciones.
 - pregunta: ¿Toman las fotos y los videos?
@@ -82,6 +83,45 @@ otros:
   grupo: ia
   enlace: Ver el agente de IA
   texto: Contesta, filtra y agenda por WhatsApp a cualquier hora.
+paquetes:
+- id: urano
+  nombre: Urano
+  titulo: Urano
+  para: Para negocios que están empezando a crecer.
+  cop: 9500
+  incluye:
+  - '15 creativos al mes: carruseles, historias o reels'
+  - Textos para cada publicación
+  - '2 redes: Facebook e Instagram'
+  - Campañas ilimitadas en Meta (Facebook e Instagram)
+  - Seguimiento cada quince días
+  - Reporte mensual con las métricas clave
+- id: saturno
+  nombre: Saturno
+  titulo: Saturno
+  para: Para empresas en expansión.
+  cop: 12900
+  incluye:
+  - '25 creativos al mes: carruseles, historias o reels'
+  - Textos para cada publicación
+  - '3 redes: Facebook, Instagram y TikTok'
+  - Campañas ilimitadas en Meta
+  - Embudo de ventas básico
+  - Reunión semanal
+  - Reporte mensual detallado
+- id: jupiter
+  nombre: Júpiter
+  titulo: Júpiter
+  para: Para empresas que quieren vender en todos los canales.
+  cop: 19900
+  incluye:
+  - '35 creativos al mes: carruseles, historias o reels'
+  - Textos para cada publicación
+  - '4 redes: Facebook, Instagram, TikTok y LinkedIn o Perfil de Empresa en Google'
+  - Campañas ilimitadas en Meta y Google Ads
+  - Embudo de ventas avanzado
+  - Asesoría semanal
+  - Reporte mensual estratégico
 ---
 {% include tema/hero.html h1="Manejo de redes sociales para empresas" h1_marca="que convierte seguidores en clientes" texto="Planeamos, diseñamos, escribimos y publicamos tus redes cada mes, y te mostramos qué publicación trajo mensajes. Planes desde $9,500 MXN + IVA al mes." boton="Cotizar por WhatsApp" mensaje=page.wa_mensaje ubicacion="hero" garantia="Tus cuentas quedan a tu nombre desde el primer día." pantalla="redes" %}
 
@@ -110,6 +150,16 @@ otros:
       <div class="srv__item aparece"><span class="srv__n">0{{ forloop.index }}</span><h3>{{ f.titulo }}</h3><div class="srv__panel"><p>{{ f.texto }}</p></div></div>
       {%- endfor %}
     </div>
+  </div>
+</section>
+
+<section class="banda" id="planes" aria-labelledby="planes-t">
+  <div class="ancho pila">
+    <div class="cabeza cabeza--centro aparece">
+      <h2 id="planes-t">Planes de manejo de redes sociales en México</h2>
+      <p>Tres planes mensuales en pesos mexicanos. Cambian en cuántas redes llevamos, cuántos diseños hacemos al mes y cuántas campañas manejamos.</p>
+    </div>
+    {% include tema/paquetes.html paquetes=page.paquetes unidad="MXN + IVA al mes" destacado="saturno" ubicacion="plan-redes" boton="Quiero el plan" mensaje_base="Hola, vengo de Since México y quiero el manejo de redes sociales con el plan" nota="Precios en pesos mexicanos, más IVA. Lo que inviertas en anuncios de Meta o Google no está incluido: se paga directo a cada plataforma. Las redes y la cuenta publicitaria quedan a nombre de tu empresa." %}
   </div>
 </section>
 
