@@ -1,6 +1,6 @@
 ---
 layout: legal
-title: Política de privacidad - Since Marketing Digital | Agencia digital en Latinoamérica
+title: Política de privacidad | Since Marketing México
 description: "Conoce nuestra política de privacidad y cómo protegemos tus datos personales en Since Marketing Digital, cumpliendo con las normativas de protección de datos en Latinoamérica."
 h1: Política de privacidad
 noindex: true
