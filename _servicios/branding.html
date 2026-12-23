@@ -42,9 +42,9 @@ cifras:
 - valor: '2018'
   pieza: anios
   texto: año en que Since empezó a hacer marketing digital para pymes.
-- valor: '1'
+- valor: '+20'
   pieza: equipo
-  texto: solo equipo para estrategia, diseño, anuncios y medición.
+  texto: personas en un equipo integral de estrategia, diseño, anuncios, SEO, web y medición.
 faq:
 - pregunta: ¿Cuánto cuesta el branding en México?
   respuesta: 'Se cotiza por paquete según lo que necesites: identidad básica, identidad completa o brandbook. Te enviamos la propuesta en pesos mexicanos.'
@@ -81,7 +81,7 @@ otros:
   enlace: Ver el agente de IA
   texto: Contesta, filtra y agenda por WhatsApp a cualquier hora.
 ---
-{% include tema/hero.html h1="Branding e identidad de marca" h1_marca="para que tu negocio se vea profesional" texto="Logo, colores, tipografías, tono y manual de marca para que tu negocio se reconozca igual en el local, en redes, en tu sitio y en una propuesta." boton="Cotizar por WhatsApp" mensaje=page.wa_mensaje ubicacion="hero" garantia="Tus cuentas quedan a tu nombre desde el primer día." pantalla="plan" %}
+{% include tema/hero.html h1="Branding e identidad de marca" h1_marca="para que tu negocio se vea profesional" texto="Logo, colores, tipografías, tono y manual de marca para que tu negocio se reconozca igual en el local, en redes, en tu sitio y en una propuesta." boton="Cotizar por WhatsApp" mensaje=page.wa_mensaje ubicacion="hero" garantia="Tus cuentas quedan a tu nombre desde el primer día." pantalla="marca" %}
 
 <section class="banda" aria-labelledby="que-hacemos">
   <div class="ancho columnas">
@@ -111,9 +111,13 @@ otros:
   </div>
 </section>
 
+{% include portafolio-marca.html %}
+
+{% include resenas-google.html servicio="branding" %}
+
 {% include tema/pasos.html id="proceso" titulo="Cómo trabajamos, paso a paso" intro="Cuatro pasos claros desde el primer mensaje." pasos=page.proceso %}
 
-{% include tema/dif.html id="cifras" titulo="Un solo equipo responsable de tus resultados" items=page.cifras boton="Cotizar por WhatsApp" mensaje=page.wa_mensaje ubicacion="cifras-marca" garantia="Tus cuentas quedan a tu nombre desde el primer día." %}
+{% include tema/dif.html id="cifras" titulo="Un equipo integral de más de 20 personas" items=page.cifras boton="Cotizar por WhatsApp" mensaje=page.wa_mensaje ubicacion="cifras-marca" garantia="Tus cuentas quedan a tu nombre desde el primer día." %}
 
 {% include tema/faq.html id="preguntas" titulo="Preguntas frecuentes" %}
 

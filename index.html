@@ -2,7 +2,7 @@
 version: home
 layout: default
 tema: componentes
-css: [portada, secciones, presencia, testimonios]
+css: [portada, secciones, presencia]
 title: "Agencia de marketing digital en México | Since Marketing"
 description: "Agencia de marketing digital en México para pymes: redes sociales, Google Ads, Meta Ads, SEO, páginas web y branding. Más de 100 empresas atendidas. Cotiza por WhatsApp."
 h1: "Agencia de marketing digital en México"
@@ -43,7 +43,7 @@ otros:
 cifras:
   - { valor: "+100", pieza: matriz, texto: "empresas atendidas por Since desde 2018." }
   - { valor: "2018", pieza: anios, texto: "año en que Since empezó a trabajar marketing digital para pymes." }
-  - { valor: "6", pieza: equipo, texto: "servicios con un mismo equipo: redes, anuncios, SEO, web, branding y agente de IA." }
+  - { valor: "+20", pieza: equipo, texto: "personas en un equipo integral: redes, anuncios, SEO, web, branding y agente de IA." }
 pasos:
   - { titulo: "Nos escribes por WhatsApp", texto: "Dinos qué vendes, en qué ciudad están tus clientes y cuánto quieres invertir al mes. Te responde una persona del equipo, no un bot." }
   - { titulo: "Revisamos tu marca y tu competencia", texto: "Vemos tus redes, tu sitio y los anuncios activos de tus competidores en México antes de proponerte algo." }
@@ -87,15 +87,29 @@ faq:
   - pregunta: "¿Hay plazo forzoso?"
     respuesta: "No pedimos permanencia. El marketing digital necesita unos meses para mostrar su mejor resultado, así que te decimos desde el inicio qué esperar en el primer mes y qué en el tercero."
 testimonios:
-  - { nombre: "Belleza Vital", url: "https://maps.app.goo.gl/c9bYuYvv9y6AeMxy8", cita: "Ellos han llevado mi negocio a otro nivel , facturación subió un 35 % ya llevo 2 años trabajando con ellos y seguro que serán más…" }
   - { nombre: "Steffanny Camargo", rol: "Camargo & Fonseca", url: "https://maps.app.goo.gl/y7A1qtRuJ1dyhNcQ9", cita: "Llevo cerca de dos años y medio trabajando con Since… Crearon nuestra página web y manejan nuestras campañas en Google, Facebook y TikTok. Lo que más valoro es sentirme acompañada." }
   - { nombre: "Laura Alejandra Perez", url: "https://maps.app.goo.gl/ETt29LiwK3GaAwJu8", cita: "He notado resultados reales en el crecimiento de mi agenda y en la llegada de nuevos pacientes, lo cual para mí es uno de los indicadores más importantes de que estamos haciendo un buen trabajo." }
   - { nombre: "Pastelería Dulcíta", url: "https://maps.app.goo.gl/S4Ju89ratZcPpjBz8", cita: "Algo que realmente los diferencia de otras agencias es que su interés se siente genuino. No se trata únicamente de prestar un servicio, sino de estar pendientes de cada detalle, hacer seguimiento diario y brindar soluciones cuando se necesitan." }
   - { nombre: "Carlos Alberto Mazo Velez", url: "https://maps.app.goo.gl/zbZqaGTM1jmAhuhp7", cita: "Lo que más puedo destacar de Since es su calidez humana… su disposición y profesionalismo se destacan en cada reunión semanal buscando acomodarse a las necesidades de tu negocio." }
   - { nombre: "Juan Escobar", url: "https://maps.app.goo.gl/nu7chvQWueYjoW1t5", cita: "Llevo trabajando con la agencia varios años, me ha gustado la metodología de trabajo, el enfoque y me parece que se estan actualizando constantemente con las tendencias del mercado." }
 ---
-{%- capture portada_texto %}Redes sociales, anuncios en Google y Meta, SEO y páginas web para pymes mexicanas, con un solo equipo que reporta en mensajes, cotizaciones y ventas.{% endcapture -%}
-{% include tema/portada.html h1="Agencia de marketing digital" h1_marca="en México" texto=portada_texto boton="Cotizar por WhatsApp" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver servicios" secundario_url="#servicios" secundario_ubicacion="hero-home-servicios" garantia="Tus cuentas quedan a tu nombre. Precios en pesos mexicanos." frase_1="Contratar a alguien para Instagram, a otro para los anuncios y a otro para el sitio." frase_2="Con Since," frase_2_marca="un solo equipo se hace cargo y te lo mide en ventas." %}
+
+<section class="v2-hero" aria-labelledby="h1">
+  <div class="v2-hero__caja">
+    <h1 id="h1">Agencia de marketing digital <span class="marca">en México</span></h1>
+    <p>Redes sociales, anuncios en Google y Meta, SEO y páginas web para pymes mexicanas. Precio publicado, reporte cada mes y un equipo integral de más de 20 personas que responde en mensajes, cotizaciones y ventas.</p>
+    <div class="cta">
+      {% include tema/boton-cta.html texto="Cotizar por WhatsApp" mensaje=page.wa_mensaje ubicacion="hero" %}
+      <a class="boton boton--contorno" href="#servicios" data-location="hero-home-servicios"><span>Ver servicios y precios</span></a>
+    </div>
+    <ul class="v2-hero__datos">
+      <li><b>★ 5,0</b> en Google</li>
+      <li>Más de 100 empresas desde 2018</li>
+      <li>Equipo en México, Colombia y Ecuador</li>
+    </ul>
+  </div>
+  <div class="ancho v2-banner"><img src="{{ '/img/ilustraciones/banner-portada.svg' | relative_url }}?v=2" width="1200" height="420" alt="Ejemplo de cómo trabaja Since: un anuncio con botón de mensaje, el embudo donde cada lead se califica, se descarta o pasa a cotización y venta, el reporte del mes y la ficha de Google con 5 estrellas" fetchpriority="low"></div>
+</section>
 
 {% include tema/logos.html rotulo="Plataformas y partners con los que trabajamos" items=page.partners %}
 
@@ -130,9 +144,29 @@ testimonios:
   </div>
 </section>
 
-{% include tema/bento.html id="servicios" titulo="Servicios de marketing digital para negocios en México" intro="Un buen producto, un cliente bien definido y un plan claro: con eso se arma el marketing que vende. Estos son los servicios con los que lo hacemos." items=page.servicios %}
+<section class="banda" id="servicios" aria-labelledby="servicios-t">
+  <div class="ancho pila">
+    <div class="cabeza aparece">
+      <h2 id="servicios-t">Qué hacemos y cuánto cuesta</h2>
+      <p>Seis servicios con un mismo equipo. La inversión en anuncios no está incluida: la pagas directo a Meta, Google o LinkedIn con tu tarjeta.</p>
+    </div>
+    <ul class="v2-precios aparece">
+      <li class="v2-precio"><span class="v2-precio__n">01</span><h3><a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}" title="Agencia de Google Ads y Meta Ads en México">Anuncios</a></h3><p>Google, Facebook, Instagram y LinkedIn armados como embudo: anuncio, página y WhatsApp.</p><p class="v2-precio__costo">Desde $5,900 MXN + IVA al mes</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">02</span><h3><a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}" title="Manejo de redes sociales en México">Redes sociales</a></h3><p>Instagram, Facebook, TikTok y LinkedIn con calendario de contenidos, diseño y copies. <strong class="v2-bonus">Incluye la gestión de tus campañas en Meta sin costo extra.</strong></p><p class="v2-precio__costo">Desde $9,500 MXN + IVA al mes</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">03</span><h3><a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}" title="Agencia SEO en México">SEO</a></h3><p>Revisión técnica, páginas por servicio y por ciudad, y contenido que responde lo que tu cliente busca en Google.</p><p class="v2-precio__costo">Se cotiza</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">04</span><h3><a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}" title="Diseño de páginas web en México">Páginas web</a></h3><p>Sitio corporativo, sitio con blog o tienda Shopify, rápido en celular y con WhatsApp a un toque.</p><p class="v2-precio__costo">Se cotiza</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">05</span><h3><a href="{{ '/servicios/branding/' | relative_url }}" title="Branding y manual de marca en México">Branding</a></h3><p>Logo, colores y manual de marca para que te veas igual en el local, en redes y en la web.</p><p class="v2-precio__costo">Se cotiza por paquete</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">06</span><h3><a href="{{ '/servicios/agente-ia-ventas/' | relative_url }}" title="Agente de IA para WhatsApp">Agente de IA</a></h3><p>Contesta precios y horarios, filtra a quien quiere comprar y agenda citas, también de noche.</p><p class="v2-precio__costo">Se cotiza</p></li>
+    </ul>
+    <p class="nota aparece">¿Vendes a otras empresas? Mira el <a href="{{ '/marketing-digital-para-empresas-b2b/' | relative_url }}" title="Marketing digital para empresas B2B">marketing B2B</a>. ¿Consultorio o clínica? Mira el <a href="{{ '/marketing-digital-para-clinicas-y-consultorios/' | relative_url }}" title="Marketing digital para médicos y consultorios">marketing para médicos</a>.</p>
+  </div>
+</section>
 
-{% include tema/srv.html id="mas-servicios" titulo="Branding, agente de IA y marketing B2B" intro="Para cuando el problema está en cómo se ve tu marca, en los mensajes de WhatsApp que nadie contesta a tiempo o en una venta larga a otras empresas. El detalle de cada uno está en la página de servicios." items=page.otros %}
+
+
+{% include resenas-google.html %}
+
+{% include portafolio-webs.html id="trabajos" titulo="Trabajo real, no plantillas" intro="Algunas de las webs y tiendas que hizo el equipo de Since. Entra a verlas en vivo." limite=3 %}
 
 <section class="banda banda--plata" aria-labelledby="equipo-t">
   <div class="ancho cabeza cabeza--centro aparece">
@@ -172,9 +206,6 @@ testimonios:
 
 {%- capture casos_pie %}Cada caso pertenece al país que marca su etiqueta. Más historias en los <a href="{{ '/casos-exito-latinoamerica/' | relative_url }}" title="Casos de éxito de Since">casos de éxito</a> y en los <a href="{{ '/testimonios-de-clientes/' | relative_url }}" title="Testimonios de clientes de Since">testimonios de clientes</a>.{% endcapture %}
 {% include tema/casos.html id="casos" titulo="Casos de clientes de Since en México y Latinoamérica" intro="Tres marcas, tres retos distintos y lo que hizo el equipo en cada una." items=page.casos pie=casos_pie %}
-
-{%- capture tes_pie %}Opiniones copiadas tal como están en Google; los puntos suspensivos marcan un corte. Puedes leerlas en <a href="https://www.google.com/maps?cid=432875832094201644" target="_blank" rel="noopener" title="Opiniones de Since en Google Maps">la ficha de Since en Google Maps ↗</a>.{% endcapture %}
-{% include tema/testimonios.html id="testimonios" titulo="Lo que dicen los clientes de Since: 5,0 en Google" intro="Una dermatóloga y una academia de ballet cuentan en video qué cambió en su negocio. Debajo están opiniones reales de la ficha de Google de Since, todas de 5 estrellas y con enlace a la original." videos=true items=page.testimonios pie=tes_pie %}
 
 <section class="banda" id="ecommerce" aria-labelledby="ecommerce-t">
   <div class="ancho columnas">

@@ -3,7 +3,7 @@
   description, canonical, feeds, favicons, Open Graph, Twitter y prefetch). Reemplaza al seo.html del tema since-tema.
   Quedan fuera el theme-color amarillo (el tema pone el suyo), las fuentes de Google (el tema trae Roboto propia) y los estilos.
 {%- endcomment -%}
-    <meta name="robots" content="{% if page.robots %}{{ page.robots }}{% elsif page.noindex %}noindex, nofollow{% else %}index, follow{% endif %}" />
+    <meta name="robots" content="{% if site.vista_previa %}noindex, nofollow{% elsif page.robots %}{{ page.robots }}{% elsif page.noindex %}noindex, nofollow{% else %}index, follow{% endif %}" />
     <meta name="geo.region" content="{{ page.geo_region | default: 'MX' }}" />
     <meta name="geo.placename" content="{% if page.geo_placename %}{{ page.geo_placename }}{% else %}México{% endif %}" />
     {% assign seo_title = page.seo_title | default: page.title %}

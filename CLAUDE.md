@@ -2,6 +2,11 @@
 
 Sitio de Since para México. Nació el 2026-12-18 como copia de `since-web` (Colombia) con todo el texto reescrito para México. Las reglas comunes del equipo están en las skills (protocolo del equipo, `metodo-web`, `redaccion-geo`).
 
+## Diseño (desde el 2026-12-22)
+
+- Diseño 5 (oscuro, Archivo y Manrope en `fuentes/`) traído de la vista previa `since-mexico-v2`. Los estilos nuevos viven en `css/v2.css` (sin capa, le gana al tema) y algunos componentes del tema se reemplazan en `_includes/tema/`.
+- Resultados de clientes siempre sin nombre ni ciudad, solo el nicho; montos en MXN (COP convertido a la tasa anotada en `_data/casos_pauta.yml`).
+
 ## Publicación
 
 - GitHub Pages con GitHub Actions (`.github/workflows/publicar.yml`, igual que since-ecuador). Dominio en `CNAME`: `agenciasincemarketing.mx`, registrado en Hostinger.

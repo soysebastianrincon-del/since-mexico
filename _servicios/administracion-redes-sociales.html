@@ -43,9 +43,9 @@ cifras:
 - valor: '2018'
   pieza: anios
   texto: año en que Since empezó a hacer marketing digital para pymes.
-- valor: '1'
+- valor: '+20'
   pieza: equipo
-  texto: solo equipo para estrategia, diseño, anuncios y medición.
+  texto: personas en un equipo integral de estrategia, diseño, anuncios, SEO, web y medición.
 faq:
 - pregunta: ¿Cuánto cuesta el manejo de redes sociales en México con Since?
   respuesta: Urano cuesta $9,500 MXN + IVA al mes, Saturno $12,900 y Júpiter $19,900, todos más IVA. Cambian en redes, diseños al mes y campañas. Lo que inviertas en anuncios de Meta se paga aparte, directo a la plataforma.
@@ -54,7 +54,7 @@ faq:
 - pregunta: ¿Toman las fotos y los videos?
   respuesta: No hacemos producción audiovisual. Tú nos compartes fotos y videos de tu negocio en una carpeta y el equipo los convierte en publicaciones; también te guiamos para grabar con el celular.
 - pregunta: ¿Puedo contratar solo una red?
-  respuesta: El plan de entrada incluye Meta (Facebook e Instagram) y TikTok. Si solo necesitas una, te lo decimos al cotizar.
+  respuesta: Facebook e Instagram cuentan como una sola red, Meta. Urano incluye 2 redes a elegir, por ejemplo Meta y TikTok, Meta y LinkedIn o TikTok y LinkedIn. Si solo necesitas una, te lo decimos al cotizar.
 - pregunta: ¿De quién son los perfiles?
   respuesta: De tu empresa. Las redes y la cuenta publicitaria quedan a tu nombre desde el primer día.
 otros:
@@ -92,8 +92,8 @@ paquetes:
   incluye:
   - '15 creativos al mes: carruseles, historias o reels'
   - Textos para cada publicación
-  - '2 redes: Facebook e Instagram'
-  - Campañas ilimitadas en Meta (Facebook e Instagram)
+  - '2 redes a elegir: Meta (Facebook e Instagram cuentan como una), TikTok o LinkedIn'
+  - 'Campañas ilimitadas en Meta (Facebook e Instagram), incluidas'
   - Seguimiento cada quince días
   - Reporte mensual con las métricas clave
 - id: saturno
@@ -104,8 +104,8 @@ paquetes:
   incluye:
   - '25 creativos al mes: carruseles, historias o reels'
   - Textos para cada publicación
-  - '3 redes: Facebook, Instagram y TikTok'
-  - Campañas ilimitadas en Meta
+  - '3 redes a elegir: Meta (Facebook e Instagram), TikTok, LinkedIn o Perfil de Empresa en Google'
+  - Campañas ilimitadas en Meta y en otra red social, incluidas
   - Embudo de ventas básico
   - Reunión semanal
   - Reporte mensual detallado
@@ -117,8 +117,8 @@ paquetes:
   incluye:
   - '35 creativos al mes: carruseles, historias o reels'
   - Textos para cada publicación
-  - '4 redes: Facebook, Instagram, TikTok y LinkedIn o Perfil de Empresa en Google'
-  - Campañas ilimitadas en Meta y Google Ads
+  - '4 redes: Meta (Facebook e Instagram), TikTok, LinkedIn y Perfil de Empresa en Google'
+  - Campañas ilimitadas en Google Ads y en hasta 3 redes sociales, incluidas
   - Embudo de ventas avanzado
   - Asesoría semanal
   - Reporte mensual estratégico
@@ -159,13 +159,24 @@ paquetes:
       <h2 id="planes-t">Planes de manejo de redes sociales en México</h2>
       <p>Tres planes mensuales en pesos mexicanos. Cambian en cuántas redes llevamos, cuántos diseños hacemos al mes y cuántas campañas manejamos.</p>
     </div>
+    <div class="v2-bonus-caja" role="note">
+      <b>Valor agregado en todos los planes:</b> la gestión de tus campañas en Meta (Facebook e Instagram) va incluida, sin costo extra. Montamos, optimizamos y medimos los anuncios para que el contenido traiga mensajes. Urano incluye campañas ilimitadas en Meta; Saturno suma otra red social, y Júpiter suma Google Ads y hasta 3 redes sociales. Lo que inviertas en anuncios lo pagas directo a Meta o Google con tu tarjeta.
+    </div>
     {% include tema/paquetes.html paquetes=page.paquetes unidad="MXN + IVA al mes" destacado="saturno" sello="Más popular" ubicacion="plan-redes" boton="Quiero el plan" mensaje_base="Hola, vengo de Since México y quiero el manejo de redes sociales con el plan" nota="Precios en pesos mexicanos, más IVA. Lo que inviertas en anuncios de Meta o Google no está incluido: se paga directo a cada plataforma. Las redes y la cuenta publicitaria quedan a nombre de tu empresa." %}
   </div>
 </section>
 
+{% include portafolio-redes.html %}
+
+{% include resultado-pauta.html %}
+
+{% include casos-pauta.html %}
+
+{% include resenas-google.html servicio="redes" %}
+
 {% include tema/pasos.html id="proceso" titulo="Cómo trabajamos, paso a paso" intro="Cuatro pasos claros desde el primer mensaje." pasos=page.proceso %}
 
-{% include tema/dif.html id="cifras" titulo="Un solo equipo responsable de tus resultados" items=page.cifras boton="Cotizar por WhatsApp" mensaje=page.wa_mensaje ubicacion="cifras-redes" garantia="Tus cuentas quedan a tu nombre desde el primer día." %}
+{% include tema/dif.html id="cifras" titulo="Un equipo integral de más de 20 personas" items=page.cifras boton="Cotizar por WhatsApp" mensaje=page.wa_mensaje ubicacion="cifras-redes" garantia="Tus cuentas quedan a tu nombre desde el primer día." %}
 
 {% include tema/faq.html id="preguntas" titulo="Preguntas frecuentes" %}
 
