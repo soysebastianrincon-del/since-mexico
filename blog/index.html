@@ -30,6 +30,7 @@ redirect_from:
 <section class="banda blog-banda" id="articulos" aria-labelledby="articulos-t">
   <div class="ancho pila">
     <div class="cabeza"><h2 id="articulos-t">Artículos recientes</h2><p>Guías escritas por el equipo que maneja las cuentas de nuestros clientes en México.</p></div>
+  {%- assign all_categories = site.posts | map: "category" | compact | uniq -%}
   <div class="blog-filters">
     <button class="blog-filter-btn active" data-filter="all">Todos <span class="filter-count">{{ site.posts | size }}</span></button>
     {% for cat in all_categories %}
@@ -51,9 +52,13 @@ redirect_from:
       {% if post.hero %}
       <div class="blog-card-image">
         <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+          {%- assign bh_440 = post.hero | replace: '.avif', '-440.avif' -%}
+          {%- assign bh_768 = post.hero | replace: '.avif', '-768.avif' -%}
+          {%- assign bh_f440 = site.static_files | where: "path", bh_440 | first -%}
+          {%- assign bh_f768 = site.static_files | where: "path", bh_768 | first -%}
           <img
-            src="{{ post.hero | replace: '.avif', '-440.avif' | relative_url }}"
-            srcset="{{ post.hero | replace: '.avif', '-440.avif' | relative_url }} 440w, {{ post.hero | replace: '.avif', '-768.avif' | relative_url }} 768w"
+            src="{% if bh_f440 %}{{ bh_440 | relative_url }}{% else %}{{ post.hero | relative_url }}{% endif %}"
+            {% if bh_f440 and bh_f768 %}srcset="{{ bh_440 | relative_url }} 440w, {{ bh_768 | relative_url }} 768w"{% endif %}
             sizes="(max-width: 767px) 100vw, 400px"
             alt="{{ post.alt | default: post.title }}"
             title="{{ post.alt | default: post.title }}"

@@ -3,6 +3,7 @@ Uso: python3 _herramientas/ilustraciones.py
 Cada pieza va sobre su propia tarjeta oscura para verse bien en fondos negros, claros o amarillos.
 Son decorativas: no muestran datos de clientes."""
 from pathlib import Path
+import sys
 
 OUT = Path(__file__).resolve().parent.parent / "img" / "ilustraciones"
 OUT.mkdir(parents=True, exist_ok=True)
@@ -12,6 +13,14 @@ G, G2 = "#5C5C66", "#8E8E98"
 B, A, V, AZ, R = "#F4F2EC", "#FFC302", "#25D366", "#4285F4", "#EA4335"
 F = "Arial, Helvetica, sans-serif"
 
+
+# País: python3 ilustraciones.py [mx|ec|co]. Cambia el nombre en el anuncio y el precio de ejemplo.
+PAIS_CFG = {
+    "mx": ("Since México", "Desde $5,900 MXN", "tunegocio.mx", "¿Envían a CDMX?", "agencia de marketing cdmx", "dentista en guadalajara"),
+    "ec": ("Since Ecuador", "Desde $220 USD", "tunegocio.ec", "¿Envían a Guayaquil?", "agencia de marketing quito", "dentista en guayaquil"),
+    "co": ("Since Colombia", "Desde $800.000 COP", "tunegocio.co", "¿Envían a Medellín?", "agencia de marketing bogotá", "dentista en medellín"),
+}
+PAIS_NOMBRE, PAIS_PRECIO, PAIS_DOMINIO, PAIS_PREGUNTA, PAIS_BUSQUEDA, PAIS_BUSQUEDA2 = PAIS_CFG[sys.argv[1] if len(sys.argv) > 1 else "mx"]
 
 def esc(s):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
@@ -79,7 +88,7 @@ G_ = {}
 
 G_["web"] = svg(320, 320,
     r(28, 46, 230, 170, N2, 14, f'stroke="{G}" stroke-width="2"') + r(28, 46, 230, 30, N3, 14) + r(28, 62, 230, 14, N3, 0)
-    + c(46, 61, 5, R) + c(62, 61, 5, A) + c(78, 61, 5, V) + r(96, 54, 140, 15, N, 7) + t(106, 65, "tunegocio.mx", 10, G2, 700)
+    + c(46, 61, 5, R) + c(62, 61, 5, A) + c(78, 61, 5, V) + r(96, 54, 140, 15, N, 7) + t(106, 65, PAIS_DOMINIO, 10, G2, 700)
     + t(46, 112, "Diseño web", 19, B, 800) + t(46, 134, "que vende", 19, A, 800)
     + r(46, 148, 120, 7, G, 3) + r(46, 162, 92, 7, G, 3) + r(46, 182, 88, 24, A, 12) + t(90, 198, "Cotizar", 12, N, 800, "middle")
     + tel(196, 120, 96, 168, N) + r(208, 146, 72, 44, A, 8) + r(208, 200, 60, 7, G, 3) + r(208, 213, 44, 7, G, 3)
@@ -91,7 +100,7 @@ G_["redes"] = svg(320, 320,
     + c(150, 112, 12, B)
     + p("M58 226 c0-7 9-9 11-3 c2-6 11-4 11 3 c0 6-11 12-11 12 s-11-6-11-12z", fill=R) + p("M94 222 h18 v12 h-12 l-6 5z", stroke=B, sw=2.5)
     + r(48, 250, 110, 7, G, 3) + r(48, 263, 80, 7, G, 3)
-    + burbuja(150, 98, 150, 38, B, "¿Envían a CDMX?", N, 12)
+    + burbuja(150, 98, 150, 38, B, PAIS_PREGUNTA, N, 12)
     + burbuja(170, 152, 126, 38, A, "¡Sí! Escríbenos", N, 12, "der")
     + r(186, 214, 104, 52, N2, 12, f'stroke="{G}" stroke-width="2"') + p("M222 228 l22 12 l-22 12z", fill=B) + c(262, 228, 4, "#25F4EE") + c(268, 236, 4, "#FE2C55"))
 
@@ -104,9 +113,9 @@ G_["pauta"] = svg(320, 320,
     + burbuja(170, 236, 134, 40, B, "Hola, vi su anuncio", N, 11, "der"))
 
 G_["seo"] = svg(320, 320,
-    r(26, 34, 268, 40, B, 20) + c(50, 54, 9, "none", f'stroke="{N}" stroke-width="3"') + p("M57 61 l7 7", stroke=N, sw=3) + t(70, 59, "agencia de marketing cdmx", 13, N, 700)
+    r(26, 34, 268, 40, B, 20) + c(50, 54, 9, "none", f'stroke="{N}" stroke-width="3"') + p("M57 61 l7 7", stroke=N, sw=3) + t(70, 59, PAIS_BUSQUEDA, 13, N, 700)
     + r(26, 92, 268, 70, N2, 12, f'stroke="{A}" stroke-width="3"') + r(40, 104, 28, 18, A, 6) + t(54, 118, "#1", 12, N, 900, "middle")
-    + t(78, 118, "tunegocio.mx", 11, G2, 700) + t(40, 144, "Tu negocio | Lo que vendes", 15, "#8AB4F8", 700)
+    + t(78, 118, PAIS_DOMINIO, 11, G2, 700) + t(40, 144, "Tu negocio | Lo que vendes", 15, "#8AB4F8", 700)
     + r(26, 176, 268, 52, N2, 12) + r(40, 190, 90, 7, G, 3) + r(40, 204, 200, 7, N3, 3)
     + r(26, 240, 268, 52, N2, 12) + r(40, 254, 70, 7, G, 3) + r(40, 268, 180, 7, N3, 3)
     + pin(262, 184))
@@ -122,7 +131,7 @@ G_["salud"] = svg(320, 320,
 G_["ia"] = svg(320, 320,
     burbuja(28, 40, 170, 42, B, "¿Cuánto cuesta?", N, 14, "izq")
     + r(92, 104, 202, 96, A, 16) + p("M280 200 l6 12 l-20 -12z", fill=A)
-    + t(108, 130, "Desde $5,900 MXN", 15, N, 900) + t(108, 152, "+ IVA al mes. ¿Te", 13, N, 700) + t(108, 172, "agendo una llamada?", 13, N, 700)
+    + t(108, 130, PAIS_PRECIO, 15, N, 900) + t(108, 152, "+ IVA al mes. ¿Te", 13, N, 700) + t(108, 172, "agendo una llamada?", 13, N, 700)
     + burbuja(28, 226, 110, 42, B, "¡Sí, va!", N, 14, "izq")
     + p("M262 238 l6 -16 l6 16 l16 6 l-16 6 l-6 16 l-6 -16 l-16 -6z", fill=A) + p("M226 268 l3 -8 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3z", fill=B)
     + c(62, 136, 22, N3) + t(62, 142, "IA", 15, A, 900, "middle"))
@@ -191,8 +200,8 @@ P_["redes"] = G_["redes"].replace('viewBox="0 0 320 320" width="320" height="320
     f'<rect x="1" y="1" width="318" height="318" rx="28" fill="{N}"', f'<rect x="-59" y="1" width="438" height="318" rx="28" fill="{N}"')
 
 P_["anuncios"] = svg(440, 320,
-    r(28, 30, 384, 36, B, 18) + t(50, 53, "dentista en guadalajara", 13, N, 700)
-    + r(28, 82, 250, 110, N2, 12, f'stroke="{A}" stroke-width="2.5"') + t(44, 106, "Patrocinado", 11, B, 900) + t(44, 124, "tunegocio.mx", 11, G2, 700)
+    r(28, 30, 384, 36, B, 18) + t(50, 53, PAIS_BUSQUEDA2, 13, N, 700)
+    + r(28, 82, 250, 110, N2, 12, f'stroke="{A}" stroke-width="2.5"') + t(44, 106, "Patrocinado", 11, B, 900) + t(44, 124, PAIS_DOMINIO, 11, G2, 700)
     + t(44, 150, "Agenda tu valoración hoy", 15, "#8AB4F8", 700) + r(44, 164, 200, 7, G, 3) + r(44, 176, 150, 7, G, 3)
     + r(28, 206, 250, 84, N2, 12) + r(44, 226, 110, 8, G, 4) + r(44, 244, 210, 7, N3, 3) + r(44, 258, 170, 7, N3, 3)
     + r(296, 82, 116, 208, N2, 12) + t(310, 106, "Mensajes", 12, B, 800)
@@ -243,7 +252,7 @@ P_["ia"] = svg(440, 320,
 # ---------- BANNER DE PORTADA (1200 x 420) ----------
 BAN = svg(1200, 420,
     # anuncio
-    r(40, 60, 300, 300, N2, 18, f'stroke="{G}" stroke-width="2"') + c(68, 90, 13, A) + t(90, 88, "Since México", 14, B, 800) + t(90, 104, "Patrocinado", 11, G2, 700)
+    r(40, 60, 300, 300, N2, 18, f'stroke="{G}" stroke-width="2"') + c(68, 90, 13, A) + t(90, 88, PAIS_NOMBRE, 14, B, 800) + t(90, 104, "Patrocinado", 11, G2, 700)
     + r(56, 120, 268, 140, A, 12) + t(76, 172, "Más mensajes,", 26, N, 900) + t(76, 204, "no más likes.", 26, N, 900)
     + r(56, 276, 268, 10, G, 5) + r(56, 294, 180, 10, G, 5) + r(56, 318, 268, 30, V, 15) + t(190, 338, "Enviar mensaje", 13, N, 800, "middle")
     # flecha
@@ -258,7 +267,7 @@ BAN = svg(1200, 420,
     + visto(488, 224, N, .7) + t(506, 228, "Cuándo lo necesita", 11, N, 700)
     + p("M585 238 v8 M585 246 H520 v12 M585 246 H650 v12", stroke=G2, sw=2.5)
     + r(468, 260, 104, 54, N3, 10, 'stroke="#FF7A6B" stroke-width="2"') + t(520, 282, "Descartado", 11, "#FF7A6B", 900, "middle") + t(520, 300, "Fuera de zona", 10, G2, 700, "middle")
-    + r(598, 260, 104, 54, N3, 10, f'stroke="{V}" stroke-width="2"') + t(650, 282, "Cotización", 11, V, 900, "middle") + t(650, 300, "Desde $5,900 MXN", 9, G2, 700, "middle")
+    + r(598, 260, 104, 54, N3, 10, f'stroke="{V}" stroke-width="2"') + t(650, 282, "Cotización", 11, V, 900, "middle") + t(650, 300, PAIS_PRECIO, 9, G2, 700, "middle")
     + p("M650 316 v14", stroke=A, sw=3) + p("M644 324 l6 7 l6 -7", stroke=A, sw=3)
     + r(470, 334, 230, 50, V, 12) + c(496, 359, 12, N) + visto(490, 359, V, .7) + t(516, 355, "Venta cerrada", 13, N, 900) + t(516, 372, "Se mide en el reporte", 10, N, 700)
     # reporte
