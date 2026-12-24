@@ -1,7 +1,7 @@
 ---
 layout: general
 title: "Sebastián Rincón | Especialista en marketing digital | Since"
-description: "Sebastián Rincón es especialista en redes sociales y publicidad digital con +8 años gestionando campañas para pymes en Colombia. Conoce su trayectoria y artículos."
+description: "Sebastián Rincón es especialista en redes sociales y publicidad digital, con más de 8 años gestionando campañas para pymes. Conoce su trayectoria."
 h1: "Sebastián Rincón: especialista en redes sociales"
 jpg: /img/sebastian-rincon-especialista-marketing-digital.jpg
 permalink: /autor/sebastian-rincon/
@@ -116,7 +116,7 @@ canonical: https://agenciasincemarketing.com/autor/sebastian-rincon/
       {% endif %}
       <h3 class="h4"><a href="{{ post.url | relative_url }}" title="{{ post.title }}">{{ post.title }}</a></h3>
       <p>{{ post.description | default: post.excerpt | strip_html | truncate: 100 }}</p>
-      <small>{{ post.date | date: "%d %b %Y" }}</small>
+      <small>{% include fecha.html f=post.date %}</small>
     </div>
     {% endfor %}
   </div>
