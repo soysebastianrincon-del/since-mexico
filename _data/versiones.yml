@@ -1,5 +1,5 @@
-# hreflang entre las sedes de Since. Copia en since-web y since-ecuador cuando México se publique.
-# x-default = es-CO. Solo páginas con texto propio en cada país.
+# hreflang entre las sedes de Since. Mismo archivo en since-web, since-ecuador y since-mexico.
+# x-default = es-CO. México (es-MX) entró el 23-dic-2026. Solo páginas con texto propio en cada país.
 home:
   es-CO: https://agenciasincemarketing.com/
   es-EC: https://agenciamarketingecuador.com/
