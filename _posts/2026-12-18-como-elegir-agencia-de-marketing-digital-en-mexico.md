@@ -54,7 +54,7 @@ En algunas agencias te atiende una persona en la venta y después tu cuenta qued
 
 ## 7. Compara propuestas con la misma regla
 
-Al comparar dos cotizaciones, ponlas lado a lado: qué incluye cada una al mes, qué no incluye, cómo se mide, a nombre de quién quedan las cuentas y si hay plazo forzoso. Muchas veces la más barata incluye mucho menos.
+Al comparar dos cotizaciones, ponlas lado a lado: qué incluye cada una al mes, qué no incluye, cómo se mide, a nombre de quién quedan las cuentas y si hay plazo forzoso. Muchas veces la más barata incluye mucho menos. Para tener una referencia, revisa [cuánto cobra una agencia de marketing digital en México]({{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-mexico/' | relative_url }} "Cuánto cobra una agencia de marketing digital en México").
 
 ## Cómo trabajamos en Since
 
